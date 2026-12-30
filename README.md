@@ -1,6 +1,6 @@
 # Komentář k vyhlášce č. 45/2018 Sb., o plánech péče, zásadách péče a podkladech k vyhlašování, evidenci a označování chráněných území
 
-Otevřený komentář k vyhlášce č. 45/2018 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; plány péče, zásady péče, zvláště chráněná území, ptačí oblasti, evropsky významné lokality, ústřední seznam ochrany přírody, přirozenost lesa, označování chráněných území, zákon č. 114/1992 Sb., přílohy 1–6
+Otevřený komentář k vyhlášce č. 45/2018 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; plány péče, zásady péče, zvláště chráněná území, ptačí oblasti, evropsky významné lokality, ústřední seznam ochrany přírody, přirozenosti lesa, označování chráněných území, zákon č. 114/1992 Sb., přílohy 1–6
 
 Konsolidované znění: dokument e-Sbírky `SB-2018-00045_2018-05-01`.
 
